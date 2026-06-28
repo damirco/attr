@@ -1,0 +1,28 @@
+{
+    "name": "damirco/attr",
+    "description": "PHP Attributes Library Package",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Damirco\\Attr\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Damirco\\Attr\\Tests\\": "test/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Damir"
+        }
+    ],
+    "require": {},
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}

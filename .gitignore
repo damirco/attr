@@ -1,0 +1,10 @@
+.idea/
+/vendor/
+composer.lock
+.phpunit.result.cache
+.phpunit.cache/
+*.phar
+.env
+.DS_Store
+Thumbs.db
+AGENTS.md
