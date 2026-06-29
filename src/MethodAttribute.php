@@ -13,7 +13,7 @@ class MethodAttribute extends AbstractAttribute
         }
     }
 
-    public function isPresentOn(object|string $object_or_method, ?string $method): bool
+    public function isPresentOn(object|string $object_or_method, ?string $method = null): bool
     {
         return $this->isAttachedTo($object_or_method, $method);
     }
